@@ -30,3 +30,36 @@ See [Adding Roles](https://github.com/benjaminpants/AmongUsCEDE-Docs/wiki/Adding
 
 ### CE_AddHook
 See [Hooks](https://github.com/benjaminpants/AmongUsCEDE-Docs/wiki/Hooks)
+
+### CE_AddIntSetting(internal_name,visual_name,suffix,default,increment,min,max)
+Adds an int setting, ints can only store whole numbers. So no decimal points.
+
+internal_name is the a string and the internal name used by CE_GetNumberSetting.
+
+visual_name is the a string and the external name displayed by the game.
+
+suffix is what is put at the end of the number, any string is allowed but only values of "x" and "s" will show up in the options menu itself, everything else will only show up on the sidebar.
+
+Everything else is an int(number with no decimal points)
+
+Example:`CE_AddIntSetting("sus_setting","Sus Level"," sus points", 50, 10, 0, 100)`
+
+### CE_AddFloatSetting(internal_name,visual_name,suffix,default,increment,min,max)
+
+Almost identical to CE_AddIntSetting, but does support decimal points.
+
+### CE_GetNumberSetting(name)
+
+Gets a custom setting by the internal name.
+
+### CE_GetInternalNumberSetting(name)
+
+Gets a built-in setting by name.
+
+Valid names are currently the following:
+* impostor_count
+* crewmate_vision
+* impostor_vision
+* max_players
+
+
