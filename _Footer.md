@@ -1,1 +1,1 @@
-test
+[Return to Home](https://github.com/benjaminpants/AmongUsCEDE-Docs/wiki) | [Functions](https://github.com/benjaminpants/AmongUsCEDE-Docs/wiki/Functions) | [Necessary Functions](https://github.com/benjaminpants/AmongUsCEDE-Docs/wiki/Necessary-Functions)
