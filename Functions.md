@@ -24,3 +24,9 @@ Returns all players on the specified role display layer, mustbealive behaves exa
 
 ### CE_GetAllPlayersOnTeam(team,mustbealive)
 Returns all players on the specified team, mustbealive behaves exactly the same as it does for CE_GetAllPlayers
+
+### CE_AddRole
+See [Adding Roles](https://github.com/benjaminpants/AmongUsCEDE-Docs/wiki/Adding-Roles).
+
+### CE_AddHook
+See [Hooks](https://github.com/benjaminpants/AmongUsCEDE-Docs/wiki/Hooks)
