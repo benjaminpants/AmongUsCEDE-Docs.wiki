@@ -48,9 +48,19 @@ Example:`CE_AddIntSetting("sus_setting","Sus Level"," sus points", 50, 10, 0, 10
 
 Almost identical to CE_AddIntSetting, but does support decimal points.
 
+### CE_AddStringSetting(internal_name,visual_name, default, names)
+
+default is the default value, starting at one.
+
+Example: `CE_AddStringSetting("vent_setting","Who Can Vent", 1, {"Impostors Only","Everybody","Nobody"})`
+
 ### CE_GetNumberSetting(name)
 
-Gets a custom setting by the internal name.
+Gets a custom numbersetting by the internal name.
+
+### CE_GetBoolSetting(name)
+
+Returns the current bool value of a Toggle Setting
 
 ### CE_GetInternalNumberSetting(name)
 
