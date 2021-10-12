@@ -35,3 +35,5 @@ If the role has primary, this controls the valid targets. valid numbers range fr
 * VPT_Others (0)
 * VPT_Self (1)
 * VPT_SelfIfNone (2)
+## immune_to_light_affectors
+If enabled, people with this role are immune to light affectors, primarily the darkroom
