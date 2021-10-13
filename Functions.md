@@ -72,4 +72,8 @@ Valid names are currently the following:
 * impostor_vision
 * max_players
 
+### CE_AmHost()
+
+returns whether or not the player the script is running on is the host
+
 
