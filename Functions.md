@@ -76,4 +76,11 @@ Valid names are currently the following:
 
 returns whether or not the player the script is running on is the host
 
+### CE_SendToHost(id,important,values)
+
+id is a byte(number ranging from 0-255)
+important is a bool, if its true, the client will send the packet instantly, be cautious when using "Important" as it will kick the client if the packet refuses to send
+values is a list of pretty much anything
+
+
 
