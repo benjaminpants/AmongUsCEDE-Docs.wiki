@@ -24,3 +24,6 @@ This function is called every frame on the host, tasks_complete is a bool that i
 
 ### OnUsePrimary(user,victim)
 This function is called on the host whenever anyone attempts to use their Primary, typically, you should add an if statement with CanUsePrimary to avoid code duplication.
+
+### OnHostRecieve(sender,id,params)
+When the host recieves a custom packet. If you don't plan on using custom packets, leave this blank.
